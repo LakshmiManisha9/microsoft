@@ -1,0 +1,480 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Microsoft Clone</title>
+
+<style>
+
+body{
+margin:0;
+font-family:Segoe UI, Arial;
+}
+
+
+
+header{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:10px 40px;
+background:white;
+border-bottom:1px solid #ddd;
+}
+
+.logo{
+font-size:22px;
+font-weight:bold;
+}
+
+nav a{
+margin:0 10px;
+text-decoration:none;
+color:black;
+font-size:14px;
+}
+
+nav a:hover{
+text-decoration:underline;
+}
+
+
+
+.hero{
+position:relative;
+}
+
+.hero img{
+width:100%;
+height:500px;
+object-fit:cover;
+}
+
+.text-box{
+position:absolute;
+top:200px;
+left:80px;
+width:400px;
+background:rgba(255,255,255,0.8);
+padding:20px;
+}
+
+.text-box button{
+padding:10px 20px;
+background:#0067b8;
+color:white;
+border:none;
+cursor:pointer;
+}
+
+
+
+.products{
+display:flex;
+justify-content:center;
+gap:40px;
+padding:60px;
+}
+
+.card{
+width:250px;
+}
+
+.card img{
+width:100%;
+}
+
+.card button{
+margin-top:10px;
+padding:8px 15px;
+background:#0067b8;
+color:white;
+border:none;
+}
+.hero-container{
+    position:relative;
+    width:100%;
+    max-width:1500px;
+    margin:0 auto;
+}
+.hero-image{
+    width:100%;
+    height:500px;
+    object-fit:cover;
+}
+.overlay-text{
+    position: absolute;  
+    top: 50%;         
+    left:30%;
+ transform: translate(-50%, -50%);
+    color:white;      
+ 
+  
+    padding: 20px;
+    border-radius: 10px;
+}
+.overlay-text h1 {
+    font-size: 36px;
+    margin-bottom: 10px;
+}
+.overlay-text p{
+
+}
+
+
+
+.overlay-text button {
+    padding: 10px 20px;
+    background: #0067b8;
+    color: white;
+    border: none;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+
+.business{
+background:#f5f5f5;
+padding:50px;
+}
+.business img{
+    width:100%;
+}
+
+.business h2{
+text-align:center;
+}
+
+.business-grid{
+display:flex;
+justify-content:center;
+gap:40px;
+margin-top:40px;
+}
+
+.business button{
+margin-top:10px;
+padding:8px 15px;
+background:#0067b8;
+color:white;
+border:none;
+}
+
+
+.business-card{
+width:250px;
+
+}
+
+
+footer{
+background:#f2f2f2;
+padding:30px;
+margin-top:40px;
+}
+
+.footer-grid{
+display:flex;
+justify-content:space-around;
+}
+
+footer a{
+display:block;
+text-decoration:none;
+color:#555;
+font-size:13px;
+margin:5px 0;
+}
+.footer-bottom{
+display:flex;
+justify-content:space-between;
+align-items:center;
+margin-top:30px;
+flex-wrap:wrap;
+}
+
+.bottom-links{
+display:flex;
+gap:15px;
+}
+
+.bottom-links a{
+text-decoration:none;
+color:#555;
+font-size:13px;
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+
+<div class="logo">
+     <img src="https://www.enableme.ch/countrys/switzerland/sponsors-partner/logos/microsoft.jpg" width="80px" height="80px">
+</div>
+
+
+<nav>
+<a href="https://www.microsoft.com/en-in/microsoft-365">Microsoft 365</a>
+<a href="https://www.microsoft.com/en-in/microsoft-teams/group-chat-software">Teams</a>
+<a href="https://copilot.microsoft.com/">Copilot</a>
+<a href="https://www.microsoft.com/en-in/windows/">Windows</a>
+<a href="https://www.microsoft.com/surface">Surface</a>
+<a href="https://www.xbox.com/">Xbox</a>
+<a href="https://support.microsoft.com/en-us?icid=DSM_TopNav_Support">Support</a>
+<a href="">Software</a>
+<a href="#">PCs&Devices</a>
+<a href="#">Entertainment</a>
+<a href="#">Business</a>
+<a href="#">developer&IT</a>
+<a href="#">Other</a>
+<a href="#">View Sitemap</a>
+<a href="#">search</a>
+<a href="#">cart</a>
+</nav>
+
+</header>
+
+
+
+<div class="hero">
+
+<img id="sliderImage" src="https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/Hero-Desktop-M365-Icon-Bounce-Premium:VP2-859x540">
+
+<div class="text-box" id="text1">
+<h2>Microsoft 365</h2>
+<p>Introducing Microsoft 365 Premium with exclusive Copilot AI features.</p>
+<button>Learn More</button>
+</div>
+
+<div class="text-box" id="text2" style="display:none;">
+<h2>Meet Surface Pro</h2>
+<p>This laptop’s unrivalled flexibility and AI features enable you to do more.</p>
+<button>Learn More</button>
+</div>
+
+</div>
+
+
+
+
+
+<div class="products">
+
+<div class="card">
+<img src="https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/Content-Card-Surface-Laptop-AI-7Ed-Sapphire-MC001?wid=406&hei=230&fit=crop">
+<h3>Surface Laptop,Copilot+ PC</h3>
+<p>Unlock AI features like Live Captions and Cocreator with this exceptionally powerful laptop.</p>
+<button>Learn more</button>
+</div>
+
+<div class="card">
+<img src="https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/gldn-XSX-CP-Xbox-Series-X?wid=406&hei=230&fit=crop">
+<h3>Xbox Series X</h3>
+<p>The fastest, most powerful Xbox ever.</p>
+<button>Shop now</button>
+</div>
+
+<div class="card">
+<img src="https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/gldn-XSS-CP-Xbox-Series-S-Evergreen?wid=406&hei=230&fit=crop">
+<h3>Xbox Series S</h3>
+<p>Next-gen performance in the smallest Xbox ever.</p>
+<button>Shop now</button>
+</div>
+<div class="card">
+<img src="https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/Content-Card-Digital-Content-Xbox-Game-Pass-Oct25?wid=406&hei=230&fit=crop">
+<h3>Xbox Game Pass Ultimate</h3>
+<p>Play new titles on day one. Enjoy hundreds of high-quality games with friends on console, PC or cloud..</p>
+<button>Join now</button>
+</div>
+
+</div>
+<div class="hero-container">
+    <img src="https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/Highlight-Hero-Windows11-GlobalLaunch:VP2-859x540" width="1500px;" height="500px;">
+
+
+<div class="overlay-text">
+    <h1>Designed for life today-and tomorrow</h1>
+    <p>The next-generation of games. Your goals. Friends and family.<br>
+        Windows 11 was made to bring you closer to everything you love.</p>
+    <button>See if your PC is ready</button>
+
+</div>
+</div>
+
+
+
+
+<div class="business">
+<h2>For Business</h2>
+
+<div class="business-grid">
+
+<div class="business-card">
+<img src="https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/Content-Card-Surface-Pro-AI-11Ed-Platinum-x86-001-COMMR?wid=406&hei=230&fit=crop">
+<h3>Surface Pro for Business,Copilot+ PC|Intel</h3>
+<p>Ultra-versatile and built with Intel® Core™ Ultra processors (Series 2) that power AI experiences to amplify your team’s productivity..</p>
+<button>Learn more</button>
+</div>
+
+<div class="business-card">
+<img src="https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/Content-Card-Microsoft-365-Copilot-COMMR-0625?wid=406&hei=230&fit=crop">
+<h3>Microsoft 365 Copilot</h3>
+<p>Save time and focus on the things that matter most with AI in Microsoft 365 for business.</p>
+<button>Learn more</button>
+</div>
+
+<div class="business-card">
+<img src="https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/Feature-Azure-Wave-Off-White?wid=406&hei=230&fit=crop">
+<h3>Limitless innovation</h3>
+<p>Design, fuel and operationalise systems that learn and adapt – with Azure.</p>
+<button>Get started with Azure</button>
+</div>
+<div class="business-card">
+<img src="https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/Feature-Azure-Wave-Off-White?wid=406&hei=230&fit=crop">
+<h3>Visual Studio 2026</h3>
+<p>Unleash potential with the world's most popular IDE for the professional developer.</p>
+<button>Download Visual Studio</button>
+</div>
+
+</div>
+
+</div>
+<div class="hero-container">
+    <img src="https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/Hero-Desktop-Womens-History-Month-2026:VP2-859x540" width="1500px;" height="500px;">
+
+
+<div class="overlay-text">
+    <h1>Highlighting the women of Microsoft</h1>
+    <p>Meet the women who are expanding the blueprint for life in tech.</p>
+    <button>Read their stories</button>
+
+</div>
+</div>
+
+
+
+<footer>
+
+<div class="footer-grid">
+
+<div>
+<h4>What's new</h4>
+<a href="https://www.microsoft.com/surface/devices/surface-pro">Surface Pro</a>
+<a href="https://www.microsoft.com/surface/devices/surface-laptop">Surface Laptop</a>
+<a href="https://www.microsoft.com/en-in/microsoft-copilot/organizations?icid=DSM_Footer_CopilotOrganizations">Copilot for organizations</a>
+<a href="https://www.microsoft.com/en-in/microsoft-copilot/for-individuals?form=MY02PT&OCID=GE_web_Copilot_Free_868g3t5nj">Capilot for personal use</a>
+<a href="https://www.microsoft.com/en-in/microsoft-365">Microsoft 365</a>
+<a href="https://www.microsoft.com/en-in/microsoft-products-and-apps">Explore microsoft products</a>
+<a href="https://www.microsoft.com/en-in/windows/apps-for-windows?icid=DSM_Footer_WhatsNew_Windows11apps">Windows 11 apps</a>
+</div>
+
+<div>
+<h4>Microsoft Store</h4>
+<a href="https://account.microsoft.com/">Account profile</a>
+<a href="https://www.microsoft.com/en-in/download">Download center</a>
+<a href="https://go.microsoft.com/fwlink/?linkid=2139749"> Microsoft Store Support</a>
+<a href="https://go.microsoft.com/fwlink/p/?LinkID=824764&clcid=0x4009">Returns</a>
+<a href="https://account.microsoft.com/orders">Order tracking</a>
+</div>
+
+<div>
+<h4>Education</h4>
+<a href="https://www.microsoft.com/en-in/education">Microsoft in education</a>
+<a href="https://www.microsoft.com/en-in/education/devices/overview">Devices for education</a>
+<a href="https://www.microsoft.com/en-in/education/products/teams">Microsoft Teams for Education</a>
+<a href="https://www.microsoft.com/en-in/education/products/microsoft-365">Microsoft 365 Education</a>
+<a href="https://www.microsoft.com/en-in/education/products/office">Office Education</a>
+<a href="https://education.microsoft.com/">Educator training and development</a>
+<a href="https://www.microsoft.com/en-us/store/b/education">Deals for students and parents</a>
+<a href="https://azure.microsoft.com/en-in/free/students/">Azure for students</a>
+</div>
+
+<div>
+    <h4>Business</h4>
+    <a href="https://www.microsoft.com/en-in/ai?icid=DSM_Footer_AI">Microsoft AI</a>
+    <a href="https://www.microsoft.com/en-in/security">Microsoft Security</a>
+    <a href="https://azure.microsoft.com/en-in/">Azure</a>
+    <a href="https://www.microsoft.com/en-in/dynamics-365">Dynamics 365</a>
+    <a href="https://www.microsoft.com/en-in/microsoft-365/business">Microsoft 365</a>
+    <a href="https://about.ads.microsoft.com/en?icid=DSM_Footer_Business_MicrosoftAdvertising">Microsoft Advertising</a>
+    <a href="https://www.microsoft.com/en-in/microsoft-365-copilot?icid=DSM_Footer_Microsoft365Copilot">Microsoft 365 Copilot</a>
+    <a href="https://www.microsoft.com/en-in/microsoft-teams/group-chat-software">Microsoft Teams</a>
+</div>
+    <div>
+    <h4>Developer&IT</h4>
+    <a href="https://developer.microsoft.com/en-us/?icid=DSM_Footer_Developer_Developer">Microsoft Developer</a>
+    <a href="https://learn.microsoft.com/">Microsoft Learn</a>
+    <a href="https://www.microsoft.com/software-development-companies/offers-benefits/isv-success?icid=DSM_Footer_SupportAIMarketplace&ocid=cmm3atxvn98">Support for AI marketplace apps</a>
+    <a href="https://techcommunity.microsoft.com/">Microsoft Tech Community</a>
+    <a href="https://marketplace.microsoft.com/?icid=DSM_Footer_Marketplace&ocid=cmm3atxvn98">Microsoft Marketplace</a>
+    <a href="https://www.microsoft.com/en-in/power-platform">Microsoft Power Platform</a>
+    <a href="https://www.microsoft.com/software-development-companies/offers-benefits/marketplace-rewards?icid=DSM_Footer_MarketplaceRewards&ocid=cmm3atxvn98">Marketplace Rewards</a>
+    <a href="https://visualstudio.microsoft.com/">Visual Studio</a>
+
+
+</div>
+
+<div>
+<h4>Company</h4>
+<a href="https://careers.microsoft.com/">Careers</a>
+<a href="https://www.microsoft.com/about">About Microsoft</a>
+<a href="https://news.microsoft.com/source/asia/region/india/?icid=DSM_Footer_Company_CompanyNews">Company news</a>
+<a href="https://www.microsoft.com/en-ca/privacy?icid=DSM_Footer_Company_Privacy">Privacy at Microsoft</a>
+<a href="https://www.microsoft.com/investor/default.aspx">Investors</a>
+<a href="https://www.microsoft.com/en/security?icid=DSM_Footer_Company_Security">Security</a>
+<a href="https://www.microsoft.com/en-in/sustainability/">Sustainability</a>
+</div>
+
+</div>
+<div class="footer-bottom">
+<div class="language">
+      English (India)
+    </div>
+  <div class="bottom-links">
+  <a href="#">Your Privacy Choices</a> |
+    <a href="#">Consumer Health Privacy</a> |
+    <a href="#">Contact</a> |
+    <a href="#">Microsoft Privacy</a> |
+    <a href="#">Terms of Use</a> |
+    <a href="#">Trademarks</a> |
+    <a href="#">About our ads</a>
+  </div>
+  <div class="copyright">
+    &copy; Microsoft 2026
+  </div>
+  </div>
+
+
+</footer>
+
+
+<script>
+
+let img = document.getElementById("sliderImage");
+let text1 = document.getElementById("text1");
+let text2 = document.getElementById("text2");
+
+setInterval(function(){
+
+if(img.src.includes("M365")){
+
+img.src="https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/Highlight-Surface-Pro-AI-11Ed-Sapphire-MC001-3000x1682:VP2-859x540";
+text1.style.display="none";
+text2.style.display="block";
+
+}else{
+
+img.src="https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/Hero-Desktop-M365-Icon-Bounce-Premium:VP2-859x540";
+text1.style.display="block";
+text2.style.display="none";
+
+}
+
+},4000);
+
+</script>
+
+</body>
+</html>
